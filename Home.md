@@ -8,7 +8,6 @@ Here you will find all the information about Crate Delight, including how to ins
 
 - [Installation](#installation)
 - [Crates and Bags](#crates-and-bags)
-- [Compatibility](#compatibility)
 - [Languages](#languages)
 - [Support](#support)
 - [Donations](#donations)
@@ -46,15 +45,6 @@ This mod brings many types of crates and bags that can be used to decorate any p
 
 - [Learn how to craft crates](https://github.com/axperty/cratedelight/wiki/Crates)
 - [Learn how to craft bags](https://github.com/axperty/cratedelight/wiki/Bags)
-
-***
-
-### Compatibility
-
-This mod is compatible with many popular mods, when installing certain mods, different crates and bags are added:
-
-- [List of compatible mods](https://github.com/axperty/cratedelight/wiki/Crates)
-
 
 ***
 
