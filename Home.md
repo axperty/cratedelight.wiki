@@ -7,39 +7,36 @@ Here you will find all the information about Crate Delight, including how to ins
 ### Quick Links
 
 - [Installation](#installation)
-- [Crates and Bags](#crates-and-bags)
-- [Languages](#languages)
-- [Support](#support)
+- [Features](#features)
+- [Translations](#translations)
+- [Help](#help)
 - [Donations](#donations)
 
 ***
 
 ### Installation
 
-- [Learn how to install Crate Delight](https://github.com/axperty/cratedelight/wiki/Installation)
+- [How to install Crate Delight](https://github.com/axperty/cratedelight/wiki/Installation)
 
 ***
 
-### Crates and Bags
+### Features
 
-This mod brings many types of crates and bags that can be used to decorate any place and save storage:
+This mod brings many types of new blocks that can be used to decorate any place and save storage:
 
-- [Learn how to craft crates](https://github.com/axperty/cratedelight/wiki/Crates)
-- [Learn how to craft bags](https://github.com/axperty/cratedelight/wiki/Bags)
+- [Crates](https://github.com/axperty/cratedelight/wiki/Crates)
+- [Bags](https://github.com/axperty/cratedelight/wiki/Bags)
+- [Stacked Blocks](https://github.com/axperty/cratedelight/wiki/Stacked_Blocks)
 
 ***
 
-### Languages
-
-This mod is available in the following languages:
-
-- English, Spanish, Chinese (Simplified and Traditional), French, German, Portuguese, Russian, Japanese, Korean, Italian, Dutch, Polish, Swedish, Ukrainian, Norwegian, Esperanto, and Czech.
+### Translations
 
 Some translations are not completely accurate as they go through an automatic translation process, they might contain any kind of mistakes. If you want to make improvements on the language files of this mod, please check [this folder.](https://github.com/axperty/cratedelight/tree/1.21-neoforge/src/main/resources/assets/cratedelight/lang)
 
 ***
 
-### Support
+### Help
 
 If you have any other questions, issues, or suggestions, you can [submit a new issue,](https://github.com/axperty/cratedelight/issues/new) or join the [Discord server.](https://discord.gg/z2E7Q78v8X)
 
