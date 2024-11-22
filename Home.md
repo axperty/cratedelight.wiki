@@ -26,7 +26,6 @@ This mod brings many types of new blocks that can be used to decorate any place 
 
 - [Crates](https://github.com/axperty/cratedelight/wiki/Crates)
 - [Bags](https://github.com/axperty/cratedelight/wiki/Bags)
-- [Stacked Blocks](https://github.com/axperty/cratedelight/wiki/Stacked_Blocks)
 
 ***
 
