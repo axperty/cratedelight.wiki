@@ -1,49 +1,21 @@
 ![Crate Delight](https://github.com/user-attachments/assets/8f3e6241-0e33-4daf-b5c7-0b1c640c47b8)
 
-Here you will find all the information about Crate Delight, including how to install this mod, compatibility with other mods, and crafting recipes.
+### Welcome to the official Crate Delight wiki! 
+
+This mod introduces crates and bags for Farmer's Delight which aim to help you save more resources. Here you will find all the information about Crate Delight, including the features, and a quick installation guide.
 
 ***
 
 ### Quick Links
 
-- [Installation](#installation)
-- [Features](#features)
-- [Translations](#translations)
-- [Help](#help)
-- [Donations](#donations)
+* [Features](https://github.com/axperty/cratedelight/wiki/Features) - Learn about the compressed blocks.
+* [Installation](https://github.com/axperty/cratedelight/wiki/Installation) - How to install Stacked Blocks.
+* [Translations](https://github.com/axperty/cratedelight/wiki/Translations) - Help translate the mod.
+* [Help](https://github.com/axperty/cratedelight/wiki/Help) - Have any questions or need help?
 
 ***
 
-### Installation
+### Support Me
 
-- [How to install Crate Delight](https://github.com/axperty/cratedelight/wiki/Installation)
-
-***
-
-### Features
-
-This mod brings many types of new blocks that can be used to decorate any place and save storage:
-
-- [Crates](https://github.com/axperty/cratedelight/wiki/Crates)
-- [Bags](https://github.com/axperty/cratedelight/wiki/Bags)
-
-***
-
-### Translations
-
-Some translations are not completely accurate as they go through an automatic translation process, they might contain any kind of mistakes. If you want to make improvements on the language files of this mod, please check [this folder.](https://github.com/axperty/cratedelight/tree/1.21-neoforge/src/main/resources/assets/cratedelight/lang)
-
-***
-
-### Help
-
-If you have any other questions, issues, or suggestions, you can [submit a new issue,](https://github.com/axperty/cratedelight/issues/new) or join the [Discord server.](https://discord.gg/z2E7Q78v8X)
-
-***
-
-### Donations
-
-If you’d like to support the development of my Minecraft mods, you can [make a donation through PayPal.](https://paypal.me/kevgelhorn) Your contributions are greatly appreciated and help me continue creating and improving these mods. Thank you so much for your support!
-
-[![Donate Button](https://github.com/user-attachments/assets/31c759e5-65cd-4455-95f3-3870f094a2eb)](https://paypal.me/kevgelhorn)
+If you want to support the development of Minecraft mods, you can [create your own server](https://url-shortener.curseforge.com/bn9fZ) or [make a donation through PayPal](https://paypal.me/kevgelhorn). Your contributions are greatly appreciated and help me continue creating and improving these mods. Thank you so much for your support!
 
