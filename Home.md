@@ -8,8 +8,8 @@ This mod introduces crates and bags for Farmer's Delight which aim to help you s
 
 ### Quick Links
 
-* [Features](https://github.com/axperty/cratedelight/wiki/Features) - Learn about the compressed blocks.
-* [Installation](https://github.com/axperty/cratedelight/wiki/Installation) - How to install Stacked Blocks.
+* [Features](https://github.com/axperty/cratedelight/wiki/Features) - Learn about the crates and bags.
+* [Installation](https://github.com/axperty/cratedelight/wiki/Installation) - How to install Crate Delight.
 * [Translations](https://github.com/axperty/cratedelight/wiki/Translations) - Help translate the mod.
 * [Help](https://github.com/axperty/cratedelight/wiki/Help) - Have any questions or need help?
 
