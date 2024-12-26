@@ -1,4 +1,4 @@
-![Crate Delight](https://github.com/user-attachments/assets/8f3e6241-0e33-4daf-b5c7-0b1c640c47b8)
+![Crate Delight](https://cdn.modrinth.com/data/9rlXSyLg/images/08301232d2f09004e6c6691604fac93d92cb462d.png)
 
 ### Welcome to the official Crate Delight wiki! 
 
