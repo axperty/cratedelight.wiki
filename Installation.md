@@ -21,4 +21,4 @@ Once you're in any of those mod websites, you have to follow these steps:
 
 ## Additional Information
 
-Please note that there is not an official version of Crate Delight for Minecraft Bedrock Edition. If you downloaded Crate Delight from any other website, please delete the file immediately and [scan your computer for viruses.](https://www.youtube.com/watch?v=aJ37b2-OhH8)
+Please note that there is not an official version of Crate Delight for Minecraft Bedrock Edition. If you downloaded Crate Delight from any other website, like 9Minecraft, please delete the file immediately and [scan your computer for viruses.](https://www.youtube.com/watch?v=aJ37b2-OhH8)
