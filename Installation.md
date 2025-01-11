@@ -21,7 +21,7 @@ Once you're in any of those mod websites, you have to follow these steps:
 
 ## Additional Information
 
-Please note that there is not an official version of Crate Delight for Minecraft Bedrock Edition. If you downloaded Crate Delight from any other website, like 9Minecraft, please delete the file immediately and [scan your computer for viruses.](https://www.youtube.com/watch?v=aJ37b2-OhH8)
+Crate Delight is also available for Minecraft Bedrock Edition, which can be downloaded [here](https://curseforge.com/minecraft-bedrock/addons/crate-delight-bedrock). If you downloaded Crate Delight from any other website, like 9Minecraft, please delete the file immediately and [scan your computer for viruses.](https://www.youtube.com/watch?v=aJ37b2-OhH8)
 
 ### Why is it unsafe to download mods from 9Minecraft?
 
