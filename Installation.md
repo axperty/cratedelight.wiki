@@ -21,11 +21,11 @@ Once you're in any of those mod websites, you have to follow these steps:
 
 ## Minecraft: Bedrock Edition
 
-You can download Crate Delight for Minecraft: Bedrock Edition exclusively on CurseForge:
+You can download Crate Delight for Minecraft: Bedrock Edition exclusively on CurseForge and MCPEDL:
 
-| **Mod Name**       | **CurseForge**                                                                 |
-|--------------------|--------------------------------------------------------------------------------|
-| **Crate Delight**  | [Download](https://www.curseforge.com/minecraft/mc-mods/crate-delight-bedrock) |
+| **Mod Name**       | **CurseForge**                                                                 | **MCPEDL**                                              |
+|---------------------|-------------------------------------------------------------------------------|---------------------------------------------------------|
+| **Crate Delight**  | [Download](https://www.curseforge.com/minecraft/mc-mods/crate-delight-bedrock) | [Download](https://mcpedl.com/crate-delight-bedrock)    |
 
 ## Additional Information
 
